@@ -2,7 +2,16 @@
 
 # 2D Limited MV Studio
 
-<p align="center" data-ecosystem-nav="1"><sub><a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a></sub></p>
+<p align="center" data-ecosystem-nav="1"><sub><b>Matrice de l'écosystème visuel</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
+<p align="center">
+  <a href="README.md">中文</a> ·
+  <a href="README.en.md">English</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <b>Français</b>
+</p>
+
 
 **Atelier de clips d'anime 2D · discipline de caméra 2D · une image, une chanson, plusieurs mondes**
 
@@ -17,7 +26,6 @@
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-8A9BA8)](#requirements)
 [![Camera](https://img.shields.io/badge/camera-2D%20limited%20%C2%B7%20no%203D-6B4FBB)](#the-camera-never-leaves-the-paper)
 
-[中文](README.zh-CN.md) · [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Français**
 
 </div>
 
@@ -398,13 +406,21 @@ MIT — voir [LICENSE](LICENSE).
 
 </div>
 
+---
 
+## Matrice de l'écosystème visuel
 
-## DSH ecosystem
+Huit dépôts, une seule chaîne de production, du scénario à l'écran. Chacun s'utilise seul ou se combine aux autres. Les cinq versions du README sont indépendantes ; l'édition chinoise fait référence.
 
-- [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) — connaissances visuelles du costume
-- [Art](https://github.com/YanKaFei/art-aesthetic-vault) — couches de style art et cinéma
-- [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) — cinéma en grille de caractères
-- [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) — direction ASCII / typographie cinétique
-- [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) — package de prompts MV anime 2D
-- [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) — recherche sur les personnages virtuels
+| Module | En bref |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | Base de connaissances visuelles du costume : structure, matière, pièces et silhouettes |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | Bibliothèque de styles : le langage visuel en preuves et en prompts |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | Moteur de cinéma ASCII : trames de 240×120 caractères, rendu déterministe |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | Réalisation ASCII / typographie cinétique : une phrase compilée en chaîne de métamorphoses |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | Studio de clips 2D : une image de personnage, une chanson, un film |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | Atlas des héroïnes virtuelles : 132 personnages, design et diffusion disséqués |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Studio d'animation par code : MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Écriture et diagnostic de scénario : 14 contrôles qualité fondés sur des preuves |
+
+<p align="center"><sub>Matrice de l'écosystème visuel · Visual Ecosystem Matrix</sub></p>

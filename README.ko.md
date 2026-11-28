@@ -2,7 +2,16 @@
 
 # 2D Limited MV Studio
 
-<p align="center" data-ecosystem-nav="1"><sub><a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a></sub></p>
+<p align="center" data-ecosystem-nav="1"><sub><b>비주얼 생태계 매트릭스</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
+<p align="center">
+  <a href="README.md">中文</a> ·
+  <a href="README.en.md">English</a> ·
+  <b>한국어</b> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
+
 
 **2D MV 공방 · 2D 카메라 제약 · 이미지 하나, 노래 하나, 여러 개의 세계**
 
@@ -17,7 +26,6 @@
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-8A9BA8)](#requirements)
 [![Camera](https://img.shields.io/badge/camera-2D%20limited%20%C2%B7%20no%203D-6B4FBB)](#the-camera-never-leaves-the-paper)
 
-[中文](README.zh-CN.md) · [English](README.md) · **한국어** · [日本語](README.ja.md) · [Français](README.fr.md)
 
 </div>
 
@@ -383,13 +391,21 @@ MIT —— [LICENSE](LICENSE) 참조.
 
 </div>
 
+---
 
+## 비주얼 생태계 매트릭스
 
-## DSH ecosystem
+여덟 개의 저장소, 시나리오에서 완성 영상까지 이어지는 하나의 제작 체인. 각각 단독으로도, 조합해서도 쓸 수 있습니다. 다섯 언어의 README는 서로 독립적이며, 중국어판이 기준입니다.
 
-- [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) — 의상 시각 지식
-- [Art](https://github.com/YanKaFei/art-aesthetic-vault) — 예술·영화 스타일 레이어
-- [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) — 문자 그리드 시네마
-- [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) — ASCII / 키네틱 타이포그래피 연출
-- [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) — 2D 애니메이션 MV 프롬프트
-- [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) — 버추얼 캐릭터 연구
+| 모듈 | 소개 |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 의상 비주얼 지식 베이스: 구조·소재·아이템·완성 룩 |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 아트 스타일 아카이브: 시각 언어를 검증 가능한 근거와 프롬프트로 |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 시네마 엔진: 240×120 문자 프레임과 결정적 렌더링 |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 키네틱 타이포 연출: 한 문장을 변형 체인으로 컴파일 |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 애니메이션 MV 스튜디오: 캐릭터 이미지 하나, 노래 하나, 완성된 영상 |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 버추얼 히로인 도감: 132명의 디자인과 확산 분석 |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 코드 애니메이션 스튜디오: MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 시나리오 진단·각본 강화: 14단계 증거 기반 QC |
+
+<p align="center"><sub>비주얼 생태계 매트릭스 · Visual Ecosystem Matrix</sub></p>
